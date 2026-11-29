@@ -1,3 +1,6 @@
+#ifdef __linux__
+#include <sys/syscall.h>
+#endif
 #include <limits.h>
 #ifndef DOC_ROOT
 #define DOC_ROOT "/persist/documents"
