@@ -1,3 +1,4 @@
+#include <limits.h>
 /* Persistencia do prototipo: pasta exclusiva no cache ext4, sem formatacao. */
 #define PAGE_NOTES 7
 #define PAGE_INPUT 8
@@ -19,7 +20,7 @@ static void wifi_submit_password(const char *value);
 static int safe_name(const char *name){return name&&name[0]&&strlen(name)<128&&strcmp(name,".")&&strcmp(name,"..")&&!strchr(name,'/')&&!strchr(name,'\\')&&!strchr(name,'\n')&&!strchr(name,'\r');}
 static int document_path(const char *path){
  if(!path||strstr(path,"/../")||strstr(path,"/./"))return 0;
- char root[1024],resolved[1024];if(!realpath(documents_root,root))return 0;
+ char root[PATH_MAX],resolved[PATH_MAX];if(!realpath(documents_root,root))return 0;
  if(!realpath(path,resolved)){char parent[1024];snprintf(parent,sizeof parent,"%s",path);char *slash=strrchr(parent,'/');if(!slash)return 0;*slash=0;if(!realpath(parent,resolved))return 0;}
  size_t n=strlen(root);return !strncmp(resolved,root,n)&&(resolved[n]==0||resolved[n]=='/');
 }

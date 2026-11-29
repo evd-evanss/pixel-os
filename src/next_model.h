@@ -39,7 +39,7 @@ static void files_actions_open(void){
 static void file_start_operation(const char *source,const char *dest,int move){
  if(file_job>0){show_notice("OPERACAO DE ARQUIVO EM ANDAMENTO");return;}
  if(!document_path(source)||!document_path(dest)||!strcmp(source,dest)){show_notice("CAMINHO INVALIDO");return;}
- char real_source[2048],real_dest_parent[2048],parent[2048];snprintf(parent,sizeof parent,"%s",dest);char *slash=strrchr(parent,'/');if(!slash)return;*slash=0;
+ char real_source[PATH_MAX],real_dest_parent[PATH_MAX],parent[2048];snprintf(parent,sizeof parent,"%s",dest);char *slash=strrchr(parent,'/');if(!slash)return;*slash=0;
  if(!realpath(source,real_source)||!realpath(parent,real_dest_parent)){show_notice("PASTA INDISPONIVEL");return;}
  size_t n=strlen(real_source);if(!strncmp(real_dest_parent,real_source,n)&&(real_dest_parent[n]==0||real_dest_parent[n]=='/')){show_notice("ESCOLHA UMA PASTA FORA DA ORIGEM");return;}
  struct stat st;if(lstat(dest,&st)==0){show_notice("JA EXISTE UM ARQUIVO COM ESSE NOME");return;}
