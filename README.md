@@ -27,6 +27,10 @@ Este repositório publica o **código do projeto, testes, ferramentas e explica�
 | Compilar e testar sem celular | [Guia de desenvolvimento](docs/build.md) |
 | Ajudar no projeto | [CONTRIBUTING](CONTRIBUTING.md) e [roadmap](docs/roadmap.md) |
 
+## Evolução para AIOS
+
+A primeira base de tarefas, ferramentas e permissões está em desenvolvimento: [arquitetura, comandos, testes e limites](docs/aios/README.md). Esta etapa usa demonstrações locais determinísticas, sem modelo remoto nem cobrança. A integração futura de apps Android de IA está registrada em [decisões](docs/aios/decisions.md).
+
 ## Visão geral
 
 ```mermaid

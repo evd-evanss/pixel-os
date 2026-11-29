@@ -8,7 +8,7 @@ modules=['sec_tsp_log','sec_common_fn','sec_cmd','sec_secure_touch','sec_tsp_dum
 for path in [firmware,key,*[args.device_dir/'modules'/(name+'.ko') for name in modules]]:
  if not path.is_file():raise SystemExit('Required local input: '+str(path))
 if key.stat().st_size!=32:raise SystemExit('Expected a 32-byte Ed25519 public key.')
-compiled=['gui','init','platform-mount','driver-loader','set-value','suspend-probe','web-reader','wifi-psk','font-raster','browser-bridge','update-helper']
+compiled=['gui','init','platform-mount','driver-loader','set-value','suspend-probe','web-reader','wifi-psk','font-raster','browser-bridge','update-helper','aios-run']
 for name in compiled:
  if not (root/'build/arm64'/name).is_file():raise SystemExit('Compile first: '+name)
 out=root/'build/rootfs'

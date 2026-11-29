@@ -163,12 +163,14 @@ static void __attribute__((unused)) card(int y,const char *title,const char *sub
 #include "editor_ui.h"
 #include "feature_ui.h"
 #include "font_ui.h"
+#include "aios_ui.h"
 #include "next_ui.h"
 #include "pixel_launcher.h"
 static void draw(void){
  draw_background();draw_status();
  if(device_locked){draw_lock_screen();return;}
- if(page==PAGE_UPDATE)draw_update_page();
+ if(page==PAGE_AIOS)draw_aios();
+ else if(page==PAGE_UPDATE)draw_update_page();
  else if(page==PAGE_BROWSER)draw_browser_page();
  else if(page==PAGE_APPEARANCE)draw_appearance();
  else if(page==PAGE_FILE_ACTIONS)draw_file_actions();
@@ -270,7 +272,7 @@ static int display_power(int on){
  write_int_file("/sys/class/backlight/panel0-backlight/brightness",0);return 0;
 }
 static void execute_power_action(void){
- if(system_update_busy()){show_notice("AGUARDE A ATUALIZACAO TERMINAR");return;}
+ if(system_update_busy()||aios_running){show_notice("AGUARDE A TAREFA ATUAL");return;}
  if(note_dirty){note_save();if(note_dirty)return;}save_preferences();battery_stats_save();sync();int result;
  if(power_action==1)result=(int)syscall(SYS_reboot,LINUX_REBOOT_MAGIC1,LINUX_REBOOT_MAGIC2,LINUX_REBOOT_CMD_RESTART2,"recovery");
  else if(power_action==2)result=(int)syscall(SYS_reboot,LINUX_REBOOT_MAGIC1,LINUX_REBOOT_MAGIC2,LINUX_REBOOT_CMD_RESTART2,"download");
@@ -286,6 +288,7 @@ static void execute_power_action(void){}
 static void tap_view(int x,int y){
  if(!screen_on)return;
  if(device_locked){if(y>=723&&y<=773&&x>=110&&x<=250){device_locked=0;page=3;controls_dirty=1;}return;}
+ if(page==PAGE_AIOS){aios_tap(x,y);return;}
  if(page==PAGE_UPDATE){update_tap(x,y);return;}
  if(page==PAGE_BROWSER){browser_tap(x,y);return;}
  if(page==PAGE_APPEARANCE){appearance_tap(x,y);return;}
@@ -418,6 +421,7 @@ int main(int argc,char **argv){
   if(gui_exit_requested&&!system_update_busy()){if(note_dirty)note_save();if(!note_dirty){save_preferences();battery_stats_save();sync();return 0;}gui_exit_requested=0;}
   controls_tick(clock_ms());
   features_tick(clock_ms());
+  aios_tick(clock_ms());
   if(controls_dirty&&screen_on){draw();present();controls_dirty=0;}
  }
 #endif

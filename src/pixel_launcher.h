@@ -21,6 +21,7 @@ static void navigate_back(void){
  controls_dirty=1;
 }
 static void draw_home(void){
+ roundrect(104,346,152,58,18,0x192330);centered_text(180,367,"AIOS",2,0xb9c8ff);
  char clock[32],date[32];lock_clock(clock,sizeof clock,date,sizeof date);centered_text(180,174,clock,6,0xeaf2ef);centered_text(180,241,date,1,0x9ba8bc);
  stroke(173,663,180,656,1.5f,0x9ba8bc);stroke(180,656,187,663,1.5f,0x9ba8bc);
  roundrect(26,695,308,88,26,0x192330);int centers[]={90,180,270};
@@ -28,15 +29,16 @@ static void draw_home(void){
  draw_app_icon(0,90,739,0xb9c8ff);draw_apps_icon(180,739,0xeaf2ef);draw_app_icon(1,270,739,0xb9c8ff);
 }
 static void draw_app_drawer(void){
- text(24,130,"Apps",3,0xeaf2ef);
+ text(24,130,"Apps",3,0xeaf2ef);roundrect(234,120,104,42,12,0x26334b);text(257,134,"AIOS",2,0xb9c8ff);
  for(int i=0;i<10;i++){int x=i%2?260:100,y=207+(i/2)*115;roundrect(x-28,y,56,56,18,0x26334b);draw_app_icon(i,x,y+28,0xb9c8ff);centered_text(x,y+70,launcher_labels[i],2,0xeaf2ef);}
 }
 static void launcher_open(int index){
  if(index==0)browser_start();else if(index==1)page=2;else if(index==2)new_note(documents_root);else if(index==3)page=PAGE_WIFI;else if(index==4)page=3;else if(index==5){font_refresh();page=PAGE_FONTS;}else if(index==6)page=PAGE_APPEARANCE;else if(index==7)page=PAGE_UPDATE;else if(index==8)page=1;else if(index==9){page=0;navigation_count=0;device_locked=1;set_screen(0);}controls_dirty=1;
 }
 static void launcher_tap(int x,int y){
- if(page==0){if(y>=695&&y<=783){if(x<135)launcher_open(0);else if(x<225)page=PAGE_APPS;else launcher_open(1);}return;}
+ if(page==0){if(x>=104&&x<=256&&y>=346&&y<=404){aios_pending=-1;page=PAGE_AIOS;return;}if(y>=695&&y<=783){if(x<135)launcher_open(0);else if(x<225)page=PAGE_APPS;else launcher_open(1);}return;}
  if(page!=PAGE_APPS)return;
+ if(x>=234&&y>=120&&y<=162){aios_pending=-1;page=PAGE_AIOS;return;}
  for(int i=0;i<10;i++){int cx=i%2?260:100,yy=207+(i/2)*115;if(x>=cx-74&&x<=cx+74&&y>=yy&&y<=yy+101){launcher_open(i);return;}}
 }
 static void draw_boot_frame(int progress){
