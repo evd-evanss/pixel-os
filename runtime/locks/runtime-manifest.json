@@ -1,0 +1,72 @@
+[
+  {
+    "name": "wpa_supplicant",
+    "version": "2.11-r2",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/wpa_supplicant-2.11-r2.apk",
+    "sha256_observed": "de9018564acf72b70581c36c68d8005ad5ebb4a934d617d0286b9037cc96ad31",
+    "dependencies": "so:libc.musl-aarch64.so.1 so:libcrypto.so.3 so:libdbus-1.so.3 so:libnl-3.so.200 so:libnl-genl-3.so.200 so:libpcsclite.so.1 so:libssl.so.3"
+  },
+  {
+    "name": "musl",
+    "version": "1.2.5-r13",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/musl-1.2.5-r13.apk",
+    "sha256_observed": "d616c430bcbe0bf452b7f6ea2669f2cad14e85644a7599f4f495115d021742ef",
+    "dependencies": ""
+  },
+  {
+    "name": "libcrypto3",
+    "version": "3.5.9-r2",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libcrypto3-3.5.9-r2.apk",
+    "sha256_observed": "36392036421de3d71fc815ed771e9c2291bc45c7a336e9651e9dd87d408dee99",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "dbus-libs",
+    "version": "1.16.2-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/dbus-libs-1.16.2-r1.apk",
+    "sha256_observed": "80f3deded80e56a93b562aa95e4b2cd333b77f8b792f9d13d2481dad4e4e5ee5",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "libnl3",
+    "version": "3.11.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libnl3-3.11.0-r0.apk",
+    "sha256_observed": "a9c411442b128defbf88f9aac7abe21ee99736ce41d811cf5ce204bd3c6a2134",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "pcsc-lite-libs",
+    "version": "2.3.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/pcsc-lite-libs-2.3.3-r0.apk",
+    "sha256_observed": "114fff4880c826b20e1e09a7e6fb258ece306467da715455b8a99e21211071b3",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "libssl3",
+    "version": "3.5.9-r2",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libssl3-3.5.9-r2.apk",
+    "sha256_observed": "7c8f76f087ef0cd74c15c1f64d575fd4e28e05c5db3a6343859b9d098676cb2d",
+    "dependencies": "libcrypto3=3.5.9-r2 so:libc.musl-aarch64.so.1 so:libcrypto.so.3"
+  },
+  {
+    "name": "iw",
+    "version": "6.9-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/iw-6.9-r0.apk",
+    "sha256_observed": "5739a3fecb602323af92307f9be3a34f0a850bde23ffb7efab7f272ccab60a15",
+    "dependencies": "so:libc.musl-aarch64.so.1 so:libnl-3.so.200 so:libnl-genl-3.so.200"
+  },
+  {
+    "name": "busybox",
+    "version": "1.37.0-r20",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/busybox-1.37.0-r20.apk",
+    "sha256_observed": "9d25af67564c92a4a4c603462efdbcd23019e90b8785f1ebcad640cbb1551c93",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "wireless-regdb",
+    "version": "2025.02.20-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/wireless-regdb-2025.02.20-r0.apk",
+    "sha256_observed": "be1dd97e30fbbac236a872335ae946a383568b19c552e8340d3aba842a91b4d9",
+    "dependencies": ""
+  }
+]

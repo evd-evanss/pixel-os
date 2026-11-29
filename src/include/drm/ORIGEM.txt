@@ -1,0 +1,4 @@
+Cabecalhos UAPI DRM do Linux v5.4, sem modificacoes.
+https://github.com/torvalds/linux/tree/v5.4/include/uapi/drm
+Avisos de licenca preservados nos cabecalhos.
+Compilacao em userspace define __user como vazio.

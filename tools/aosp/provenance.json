@@ -1,0 +1,26 @@
+[
+  {
+    "path": "tools/aosp/unpack_bootimg.py",
+    "url": "https://android.googlesource.com/platform/system/tools/mkbootimg/+/refs/heads/main/unpack_bootimg.py",
+    "sha256_observado": "a9d260978a63bd06a24b6347e7dee8a28ff96639793caea15dff6aa491316308",
+    "license": "Apache-2.0; copyright original preservado no arquivo"
+  },
+  {
+    "path": "tools/aosp/mkbootimg.py",
+    "url": "https://android.googlesource.com/platform/system/tools/mkbootimg/+/refs/heads/main/mkbootimg.py",
+    "sha256_observado": "37d84b3d162e0bc62e36c1f4e1c63c85ea0caa9f29be023eb2f8efe006ad948c",
+    "license": "Apache-2.0; copyright original preservado no arquivo"
+  },
+  {
+    "path": "tools/aosp/gki/generate_gki_certificate.py",
+    "url": "https://android.googlesource.com/platform/system/tools/mkbootimg/+/refs/heads/main/gki/generate_gki_certificate.py",
+    "sha256_observado": "1bb1feec68a13da18d581aa2c631798f86f6bc10b55d587b2dd31446a0f8a203",
+    "license": "Apache-2.0; copyright original preservado no arquivo"
+  },
+  {
+    "path": "tools/aosp/avbtool.py",
+    "url": "https://android.googlesource.com/platform/external/avb/+/refs/heads/main/avbtool.py",
+    "sha256_observado": "e5a664a38db623da00f080219bc0ee60a640a9dc4a872803616fae4938ac749b",
+    "license": "MIT; copyright original preservado no arquivo"
+  }
+]

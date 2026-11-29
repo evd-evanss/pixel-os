@@ -1,0 +1,9 @@
+{
+  "model": "SM-F711B",
+  "stock_build": "F711BXXU2CVF1",
+  "kernel_release_observed": "5.4.147-qgki-24218971-abF711BXXU2CVF1",
+  "recovery_partition_bytes": 100663296,
+  "touch_firmware_filename": "fts9cu80f_b2.bin",
+  "touch_firmware_sha256_observed": "be5d7782fe727951d66f6c7506abb105683882e0117e26ebd71b6d45e330e9c3",
+  "note": "Observed laboratory profile, not a general device compatibility detector. No manufacturer binaries included."
+}

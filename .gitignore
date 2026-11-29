@@ -1,0 +1,25 @@
+# Local build, downloads and device-specific material
+/build/
+/.cache/
+/local/
+/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Never publish firmware, partition dumps, credentials or signing keys
+*.img
+*.img.lz4
+*.ko
+*.apk
+*.tar
+*.tar.gz
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
+*.sig
+wifi.conf
+*.log
+.env
+.env.*

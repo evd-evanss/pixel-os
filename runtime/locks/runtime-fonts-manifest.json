@@ -1,0 +1,93 @@
+[
+  {
+    "name": "freetype",
+    "version": "2.13.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/freetype-2.13.3-r0.apk",
+    "sha256_observed": "0cb7c95edd545b634912d869ff6c50deeedde9b0d18cdc4f934ff9ef816bb1b3",
+    "dependencies": "so:libbrotlidec.so.1 so:libbz2.so.1 so:libc.musl-aarch64.so.1 so:libpng16.so.16 so:libz.so.1"
+  },
+  {
+    "name": "brotli-libs",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-libs-1.1.1-r0.apk",
+    "sha256_observed": "c4ecb26f02ab93c7e41c019c98bf024bd6d90593be308a003bc516806732500e",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "musl",
+    "version": "1.2.5-r13",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/musl-1.2.5-r13.apk",
+    "sha256_observed": "d616c430bcbe0bf452b7f6ea2669f2cad14e85644a7599f4f495115d021742ef",
+    "dependencies": ""
+  },
+  {
+    "name": "libbz2",
+    "version": "1.0.8-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libbz2-1.0.8-r6.apk",
+    "sha256_observed": "1d588037cc45108acafdbb1507e9f683019a8816fb74d9aba9b0a2dc099463c4",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "libpng",
+    "version": "1.6.59-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpng-1.6.59-r0.apk",
+    "sha256_observed": "93132da4155e062e12347aca01a761491b8fc40a1ffa955bd588d911550f2bdf",
+    "dependencies": "so:libc.musl-aarch64.so.1 so:libz.so.1"
+  },
+  {
+    "name": "zlib",
+    "version": "1.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zlib-1.4-r0.apk",
+    "sha256_observed": "279972bab4f817182d9617984880bc29471f1d3016f92265be10d71e6f95ca74",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "freetype-dev",
+    "version": "2.13.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/freetype-dev-2.13.3-r0.apk",
+    "sha256_observed": "3ad4f9747ee3ad7bceb6c833040e52c44d7d6e6260be14051b6ede70af78d5c8",
+    "dependencies": "freetype=2.13.3-r0 pc:bzip2 pc:libbrotlidec pc:libpng pc:zlib pkgconfig"
+  },
+  {
+    "name": "bzip2-dev",
+    "version": "1.0.8-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/bzip2-dev-1.0.8-r6.apk",
+    "sha256_observed": "dc42b410ffe8b32e7679c758f014b52565d6b9a703639568a939d7f2a1ef61e5",
+    "dependencies": "libbz2=1.0.8-r6 pkgconfig"
+  },
+  {
+    "name": "pkgconf",
+    "version": "2.4.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/pkgconf-2.4.3-r0.apk",
+    "sha256_observed": "aac7d6e71d71294cbfefdaaa29ce56eccb758a2d7131861aa6d1bc32ba8e7c57",
+    "dependencies": "so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "brotli-dev",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-dev-1.1.1-r0.apk",
+    "sha256_observed": "953fe0d1dd232fac74af462ab048421f1f977164c930c125620e12644cbc88f8",
+    "dependencies": "brotli=1.1.1-r0 brotli-libs=1.1.1-r0 pkgconfig"
+  },
+  {
+    "name": "brotli",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-1.1.1-r0.apk",
+    "sha256_observed": "3cdae79e10d6ef04e7e5e4dd0399b17cd999d29616006b4b77e0cb09c22ef341",
+    "dependencies": "so:libbrotlidec.so.1 so:libbrotlienc.so.1 so:libc.musl-aarch64.so.1"
+  },
+  {
+    "name": "libpng-dev",
+    "version": "1.6.59-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpng-dev-1.6.59-r0.apk",
+    "sha256_observed": "3a8d354e155ce2fe0924223ff81bfe862a7d93a5756d38a571ebb0b8d5404493",
+    "dependencies": "libpng=1.6.59-r0 pc:zlib pkgconfig"
+  },
+  {
+    "name": "zlib-dev",
+    "version": "1.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zlib-dev-1.4-r0.apk",
+    "sha256_observed": "45fe9891c03d02d8ba155d15ff6da9d92aa2bcef045fbd085ed913c334145086",
+    "dependencies": "pkgconfig zlib=1.4-r0"
+  }
+]
