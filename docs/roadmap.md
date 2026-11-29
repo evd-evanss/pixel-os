@@ -29,3 +29,12 @@ O roadmap indica trabalho proposto, não funções já implementadas.
 - [ ] Suporte a outras placas por perfis separados.
 
 Câmera, telefonia, Bluetooth, aceleração gráfica, sandbox de apps e um motor web completo são projetos maiores. Abra uma proposta técnica antes de começar mudanças amplas: explique qual camada será alterada e como pretende medir o resultado.
+
+## AIOS — direção registrada
+
+- [ ] Ferramentas locais com permissões por tarefa e acompanhamento visual.
+- [ ] Executor isolado, com verificação de suporte do kernel e falha fechada.
+- [ ] Adaptador de modelo somente após escolher provedor e política de dados/custos.
+- [ ] Futuro: investigar apps Android de IA (Grok, ChatGPT e Gemini) e uma ponte controlada ao mediador.
+
+Ver [decisões do AIOS](aios/decisions.md), incluindo o pedido explícito sobre apps Android e as perguntas ainda abertas.

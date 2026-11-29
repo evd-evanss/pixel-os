@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "transport": "private inherited AF_UNIX SOCK_SEQPACKET; C structs, local ABI only",
+  "remote_model": false,
+  "tools": [
+    {"name":"battery.read","capability":1,"effect":"read capacity only"},
+    {"name":"brightness.set","capability":2,"input":"integer percent 5..100","effect":"write panel0 brightness"},
+    {"name":"documents.list","capability":4,"effect":"up to 50 names in Documents; not content"},
+    {"name":"documents.read","capability":8,"input":"exact granted relative path","limit_bytes":4095,"effect":"read UTF-8 regular file; no symlinks"},
+    {"name":"notes.create","capability":16,"input":"UTF-8 text","effect":"new file under Documents/AIOS; never overwrite"}
+  ],
+  "task_limits": {"calls":8,"wall_seconds":15,"cpu_seconds":2,"address_space_mib":32}
+}

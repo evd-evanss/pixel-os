@@ -54,10 +54,12 @@ static void appearance_tap(int x,int y){
 static void draw_file_actions(void){
  feature_back_button();text(22,125,"Arquivo",3,0xeaf2ef);char label[28];snprintf(label,sizeof label,"%.27s",file_action_name);text(22,176,label,1,0x9ba8bc);
  const char *labels[]={"Copiar","Mover","Renomear","Excluir para Lixeira"};for(int i=0;i<4;i++){int y=226+i*84;roundrect(20,y,320,64,14,0x26334b);text(36,y+24,labels[i],i==3?1:2,0xb9c8ff);}
+ roundrect(20,574,320,42,12,0x26334b);text(36,589,"AIOS: copiar texto autorizado",1,0xb9c8ff);
  text(22,626,"Copiar/mover: abra a pasta de destino",1,0x9ba8bc);text(22,652,"e toque em Colar.",1,0x9ba8bc);text(22,704,"A Lixeira fica em Documentos.",1,0x9ba8bc);
 }
 static void file_actions_tap(int x,int y){
  if(y>=65&&y<=108&&x<130){page=2;return;}
+ if(y>=574&&y<=616){aios_offer_document(file_action_path);return;}
  if(y>=226&&y<562&&(y-226)%84<64){int action=(y-226)/84;if(action<2){snprintf(file_clipboard,sizeof file_clipboard,"%s",file_action_path);file_clipboard_move=action==1;page=2;show_notice("ESCOLHA A PASTA E TOQUE EM COLAR");}
  else if(action==2)begin_dialog(10,"Novo nome",file_action_name);else files_trash();}controls_dirty=1;
 }
@@ -72,7 +74,7 @@ static void draw_update_page(void){
  text(22,663,"Copie IMG, META e SIG para a pasta",1,0x9ba8bc);text(22,689,"Documentos/Atualizacoes pelo USB.",1,0x9ba8bc);text(22,733,"Preferencias e documentos preservados.",1,0x9ba8bc);
 }
 static void update_tap(int x,int y){
- if(update_busy){show_notice("AGUARDE A OPERACAO TERMINAR");return;}
+ if(update_busy||aios_running){show_notice("AGUARDE A TAREFA ATUAL");return;}
  if(y>=65&&y<=108&&x<130)page=0;
  else if(y>=399&&y<=461)update_start(0);
  else if(y>=483&&y<=545)update_start(1);
