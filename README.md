@@ -19,7 +19,7 @@ Este repositório publica o **código do projeto, testes, ferramentas e explica�
 |---|---|
 | O que criamos e o que reutilizamos | [Arquitetura e camadas](docs/architecture.md) |
 | Como o Wi-Fi passou a funcionar | [Wi-Fi, do rádio à interface](docs/wifi.md) |
-| Como ligamos as telas e o toque | [Boot, vídeo, entrada e dobra](docs/hardware.md) |
+| Quais comandos e códigos fizeram boot, tela e toque funcionar | [Passo a passo do laboratório](docs/hardware.md) |
 | Como notas, arquivos e atualizações persistem | [Dados e atualizador](docs/storage-and-updates.md) |
 | Por que o navegador precisou de serviços externos à GUI | [Navegador e runtime](docs/browser.md) |
 | Como chegamos até aqui, incluindo os erros | [Diário de engenharia](docs/journey.md) |
